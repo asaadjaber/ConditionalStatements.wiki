@@ -1,5 +1,5 @@
 * Active Compilation Conditions (Preprocessor Macros).
 
-**Peripheral Topics **
+**Peripheral Topics**
 * Linking
 * Clang
